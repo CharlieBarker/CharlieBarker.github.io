@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-30T18:55:35+00:00",
+ "generated": "2026-12-07T18:58:57+00:00",
  "author": "Charlie George Barker",
  "source": "OpenAlex",
  "altmetric_enabled": false,
  "totals": {
-  "date": "2026-11-30",
+  "date": "2026-12-07",
   "papers": 6,
   "first_author_papers": 2,
-  "citations": 62,
+  "citations": 64,
   "h_index": 3,
   "altmetric": null
  },
@@ -37,16 +37,16 @@
    {
     "year": 2025,
     "papers": 3,
-    "citations": 37,
+    "citations": 38,
     "h_index": 2,
-    "new_citations": 24
+    "new_citations": 25
    },
    {
     "year": 2026,
     "papers": 6,
-    "citations": 62,
+    "citations": 64,
     "h_index": 3,
-    "new_citations": 21
+    "new_citations": 22
    }
   ],
   "first_author": [
@@ -99,10 +99,10 @@
    "venue": "Nature Metabolism",
    "type": "article",
    "first_author": false,
-   "citations": 7,
+   "citations": 8,
    "by_year": {
     "2025": 1,
-    "2026": 6
+    "2026": 7
    }
   },
   {
@@ -163,11 +163,11 @@
    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
    "type": "preprint",
    "first_author": false,
-   "citations": 34,
+   "citations": 35,
    "by_year": {
     "2023": 3,
     "2024": 6,
-    "2025": 15,
+    "2025": 16,
     "2026": 10
    }
   },
@@ -238,6 +238,14 @@
    "papers": 6,
    "first_author_papers": 2,
    "citations": 62,
+   "h_index": 3,
+   "altmetric": null
+  },
+  {
+   "date": "2026-12-07",
+   "papers": 6,
+   "first_author_papers": 2,
+   "citations": 64,
    "h_index": 3,
    "altmetric": null
   }
